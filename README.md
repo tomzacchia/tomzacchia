@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a Front-End Developer with a passion for clean UIs and learning about clean code best practices.
+I am a full-stack developer based out of Montreal, QC.
 
 ## Social Media
 
